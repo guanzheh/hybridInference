@@ -1512,7 +1512,7 @@ msgid ""
 "with `\"disable_connections\": false`. With the API:"
 msgstr ""
 "在控制台里，在机构的 **Settings** 页点 **Delete "
-"organization**。输入机构名称，再确认你的身份。控制台总是关掉这个机构的 SSO 连接。想保留它们，就调用 API 并传 "
+"organization**。输入机构名称，再确认你的身份。控制台总是关掉这个机构的 SSO 连接。想让它们保持开启，就调用 API 并传 "
 "`\"disable_connections\": false`。用 API 的话："
 
 #: ../developer/organizations.md:563
