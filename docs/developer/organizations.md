@@ -548,9 +548,9 @@ Things to know:
 A delete cannot be undone. To stop an organization for some time, suspend it.
 
 In the console, select **Delete organization** on the **Settings** page of
-the organization. Type its name and confirm who you are. The box **Turn off
-the SSO connections of this organization** is checked at the start: clear it
-to keep the entries on. With the API:
+the organization. Type its name and confirm who you are. The console always
+switches the SSO connections off. To keep them on, call the API with
+`"disable_connections": false`. With the API:
 
 ```bash
 curl -s -X DELETE \
