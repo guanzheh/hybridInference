@@ -623,7 +623,8 @@ ALTER TABLE orgs
 
 - **A new tab**, `/dashboard/admin/organizations`: the totals, the status tabs with their counts, the
   search, the table with a sort on each figure, and the **New organization** dialog (a name, one SSO
-  connection or more from `available_connections`, and a monthly limit in the ledger currency).
+  connection from `available_connections`, and a monthly limit in the ledger currency). More connections
+  are attached on the Settings page (decision 18).
 - **One organization**, `/dashboard/admin/organizations/[id]/…`: the five pages. This is the first route
   of the Admin Console that has an id in the path.
 - **The same views, with the organization as an input.** Today the views of #1841 read the organization of
@@ -810,3 +811,4 @@ On 2026-11-29 the author of the RFC decided after a check of the console by hand
 | # | Question | Decision |
 |---|---|---|
 | 17 | Does the delete dialog offer to keep the SSO connections on? | No. The console always turns them off, which is the default of the gateway. The route keeps `disable_connections` for a call of the API, and Admin Settings turns an entry on again after the delete. A platform administrator who signs in only through such a connection gets the refusal `last_sign_in`, and sets a password first |
+| 18 | How many SSO connections does the **New organization** dialog take? | One, as the prototype of the RFC shows. The route takes one or more; the Settings page attaches the others |
